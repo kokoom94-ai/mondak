@@ -1,6 +1,6 @@
 {
  "meta": {
-  "collected_at": "2026-12-24 03:42 KST",
+  "collected_at": "2026-12-24 10:10 KST",
   "window_days": 14,
   "cadence": "3h",
   "source": "지역 언론 RSS 5곳(직링크)+Google News — 사안별 보도 매체수 집계",
@@ -12,7 +12,7 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307624",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "헤드라인제주",
     "뉴스제주",
     "제주의소리",
@@ -22,7 +22,17 @@
     "news.kbs.co.kr",
     "제주도민일보"
    ],
-   "n": 8,
+   "outlets": [
+    "뉴스N제주",
+    "헤드라인제주",
+    "뉴스제주",
+    "제주의소리",
+    "제주일보",
+    "viva100.com",
+    "news.kbs.co.kr",
+    "제주도민일보"
+   ],
+   "n": 9,
    "sec": "정치/행정"
   },
   {
@@ -30,7 +40,7 @@
    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806777",
    "src": "weeklytoday.com",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "헤드라인제주",
     "weeklytoday.com",
     "cwn.kr",
@@ -38,33 +48,136 @@
     "seoul.co.kr",
     "news.kbs.co.kr"
    ],
-   "n": 6,
+   "outlets": [
+    "weeklytoday.com",
+    "헤드라인제주",
+    "cwn.kr",
+    "한겨레",
+    "seoul.co.kr",
+    "news.kbs.co.kr",
+    "kmib.co.kr"
+   ],
+   "n": 7,
    "sec": "교육/청년"
   },
   {
-   "t": "제주도, 분산에너지 특화지역 4개 모델 모두 지정…지역 에너지 자립 본격화",
-   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307614",
+   "t": "의료연대 제주지부, 첫 상급종합병원 지정 환영…“지정은 끝이 아니라 시작”",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307668",
    "src": "뉴스N제주",
    "d": "2026-12-24",
    "outlets": [
+    "헤드라인제주",
     "뉴스제주",
-    "제주매일",
-    "신아일보",
+    "제주의소리",
     "뉴스N제주",
-    "news.kbs.co.kr"
+    "jemin.com",
+    "mediajeju.com",
+    "연합뉴스"
+   ],
+   "n": 7,
+   "sec": "복지/사회서비스"
+  },
+  {
+   "t": "제주관광공사, 미식존 티켓 판매 수익금 665만5천 원 전액 기부",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307637",
+   "src": "뉴스N제주",
+   "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주",
+    "news.bbsi.co.kr",
+    "BBS불교방송"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "news.bbsi.co.kr",
+    "BBS불교방송",
+    "헤드라인제주",
+    "제주의소리"
    ],
    "n": 5,
-   "sec": "환경/에너지"
+   "sec": "문화/관광/스포츠"
+  },
+  {
+   "t": "강원농협 제주 농가 지원감귤 20.9t 공동구매 추진",
+   "link": "https://www.kado.net/news/articleView.html?idxno=2093542",
+   "src": "kado.net",
+   "d": "2026-12-24",
+   "outlets_prev": [
+    "kado.net",
+    "충청타임즈"
+   ],
+   "outlets": [
+    "kado.net",
+    "충청타임즈",
+    "연합뉴스",
+    "미디어인뉴스",
+    "뉴스1"
+   ],
+   "n": 5,
+   "sec": "1차산업"
+  },
+  {
+   "t": "제주, 2차 공공기관 이전 성적표 '참담’... 한국문화관광연구원 1곳 그...",
+   "link": "http://www.inews24.com/view/9991570",
+   "src": "inews24.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "news.kbs.co.kr",
+    "한라일보",
+    "traveltimes.co.kr",
+    "여행신문",
+    "inews24.com"
+   ],
+   "n": 5,
+   "sec": "문화/관광/스포츠"
+  },
+  {
+   "t": "'우박 피해' 제주 남원읍·성산읍·표선면, 특별재난지역 선포",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604333",
+   "src": "헤드라인제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "헤드라인제주",
+    "뉴스제주",
+    "제주의소리",
+    "제주일보",
+    "제주도민일보"
+   ],
+   "n": 5,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "제주도, 2026 안전단체 성과공유회 개최",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604339",
+   "src": "헤드라인제주",
+   "d": "2026-12-24",
+   "outlets_prev": [
+    "헤드라인제주",
+    "제주뉴스"
+   ],
+   "outlets": [
+    "헤드라인제주",
+    "제주뉴스",
+    "제주사회복지신문",
+    "타임뉴스"
+   ],
+   "n": 4,
+   "sec": "정치/행정"
   },
   {
    "t": "제주 해녀문화 체험, 어촌마을 새 소득원으로 자리매김",
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307606",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "뉴시스",
     "헤드라인제주",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "뉴시스",
+    "헤드라인제주"
    ],
    "n": 3,
    "sec": "1차산업"
@@ -74,10 +187,15 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307607",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "헤드라인제주",
     "지금제주",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "헤드라인제주",
+    "지금제주"
    ],
    "n": 3,
    "sec": "문화/관광/스포츠"
@@ -87,10 +205,15 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307619",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "제주일보",
     "제주의소리",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "제주일보",
+    "제주의소리"
    ],
    "n": 3,
    "sec": "문화/관광/스포츠"
@@ -100,9 +223,14 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307615",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "지금제주",
     "뉴스N제주",
+    "뉴스체인지"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "지금제주",
     "뉴스체인지"
    ],
    "n": 3,
@@ -113,23 +241,41 @@
    "link": "https://www.pennmike.com/news/articleView.html?idxno=135195",
    "src": "pennmike.com",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "제주의소리",
     "pennmike.com",
+    "뉴스1"
+   ],
+   "outlets": [
+    "pennmike.com",
+    "제주의소리",
     "뉴스1"
    ],
    "n": 3,
    "sec": "교육/청년"
   },
   {
-   "t": "제주관광공사, 미식존 티켓 판매 수익금 665만5천 원 전액 기부",
-   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307637",
-   "src": "뉴스N제주",
+   "t": "정부 제2차 공공기관 이전 계획에 공직 사회 \"제주 홀대\" 규탄",
+   "link": "https://www.mediajeju.com/news/articleView.html?idxno=368104",
+   "src": "mediajeju.com",
    "d": "2026-12-24",
    "outlets": [
     "뉴스N제주",
-    "news.bbsi.co.kr",
-    "BBS불교방송"
+    "헤드라인제주",
+    "mediajeju.com"
+   ],
+   "n": 3,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "김창열미술관, 개관 10년 만에 연간 관람객 9만 명 돌파",
+   "link": "https://www.newsjeju.net/news/articleView.html?idxno=430242",
+   "src": "뉴스제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스제주",
+    "제주의소리",
+    "제주일보"
    ],
    "n": 3,
    "sec": "문화/관광/스포츠"
@@ -139,6 +285,10 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307649",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주",
+    "제주환경일보"
+   ],
    "outlets": [
     "뉴스N제주",
     "제주환경일보"
@@ -151,9 +301,13 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307654",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "뉴스제주",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "뉴스제주"
    ],
    "n": 2,
    "sec": "복지/사회서비스"
@@ -163,9 +317,13 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307640",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "헤드라인제주",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "헤드라인제주"
    ],
    "n": 2,
    "sec": "신산업/AX"
@@ -175,9 +333,13 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307641",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "헤드라인제주",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "헤드라인제주"
    ],
    "n": 2,
    "sec": "복지/사회서비스"
@@ -187,9 +349,13 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307652",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "뉴스제주",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "뉴스제주"
    ],
    "n": 2,
    "sec": "복지/사회서비스"
@@ -199,9 +365,13 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307608",
    "src": "뉴스N제주",
    "d": "2026-12-24",
-   "outlets": [
+   "outlets_prev": [
     "제주환경일보",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "제주환경일보"
    ],
    "n": 2,
    "sec": "정치/행정"
@@ -211,6 +381,10 @@
    "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604313",
    "src": "헤드라인제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "헤드라인제주",
+    "뉴스N제주"
+   ],
    "outlets": [
     "헤드라인제주",
     "뉴스N제주"
@@ -219,22 +393,14 @@
    "sec": "복지/사회서비스"
   },
   {
-   "t": "제주도, 2026 안전단체 성과공유회 개최",
-   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604339",
-   "src": "헤드라인제주",
-   "d": "2026-12-24",
-   "outlets": [
-    "헤드라인제주",
-    "제주뉴스"
-   ],
-   "n": 2,
-   "sec": "정치/행정"
-  },
-  {
    "t": "제주대, 21년 만에 학생총회...우여곡절 끝 ‘대법원장 탄핵 규탄’ 결의",
    "link": "https://www.jejusori.net/news/articleView.html?idxno=509603",
    "src": "제주의소리",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주의소리",
+    "뉴스1"
+   ],
    "outlets": [
     "제주의소리",
     "뉴스1"
@@ -247,6 +413,10 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307613",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주",
+    "제주환경일보"
+   ],
    "outlets": [
     "뉴스N제주",
     "제주환경일보"
@@ -259,6 +429,10 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307609",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주",
+    "타임뉴스"
+   ],
    "outlets": [
     "뉴스N제주",
     "타임뉴스"
@@ -267,22 +441,73 @@
    "sec": "1차산업"
   },
   {
-   "t": "강원농협 제주 농가 지원감귤 20.9t 공동구매 추진",
-   "link": "https://www.kado.net/news/articleView.html?idxno=2093542",
-   "src": "kado.net",
+   "t": "블랙야크, 제주 해녀들과 김장 나눔 봉사 참여…지역에 온정",
+   "link": "https://www.news1.kr/industry/distribution/6397616",
+   "src": "뉴스1",
    "d": "2026-12-24",
    "outlets": [
-    "kado.net",
-    "충청타임즈"
+    "뉴스1",
+    "ftoday.co.kr"
    ],
    "n": 2,
-   "sec": "1차산업"
+   "sec": "문화/관광/스포츠"
+  },
+  {
+   "t": "제주대병원, 도내 최초 상급종합병원 지정…지역완결형 의료체계 구축 ...",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126908",
+   "src": "news.bbsi.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "news.bbsi.co.kr",
+    "whosaeng.com"
+   ],
+   "n": 2,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "제주도, 재생에너지 활용 40㎿급 AI 데이터센터 조성 추진",
+   "link": "https://www.yna.co.kr/view/AKR20261224047900056?input=1195m",
+   "src": "연합뉴스",
+   "d": "2026-12-24",
+   "outlets": [
+    "연합뉴스",
+    "제주환경일보"
+   ],
+   "n": 2,
+   "sec": "신산업/AX"
+  },
+  {
+   "t": "곳곳 화이트 크리스마스…전라·제주 20㎝ 이상",
+   "link": "https://biz.sbs.co.kr/article_hub/20000354819?division=NAVER",
+   "src": "biz.sbs.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "biz.sbs.co.kr",
+    "연합뉴스"
+   ],
+   "n": 2,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "제주 가는 문화관광연구원, 청주 가는 한국공항공사",
+   "link": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500983",
+   "src": "traveltimes.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "traveltimes.co.kr",
+    "여행신문"
+   ],
+   "n": 2,
+   "sec": "문화/관광/스포츠"
   },
   {
    "t": "제주소방서 의용소방대연합회, 제주365치과의원과 업무협약",
    "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604350",
    "src": "헤드라인제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "헤드라인제주"
+   ],
    "outlets": [
     "헤드라인제주"
    ],
@@ -294,6 +519,9 @@
    "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604348",
    "src": "헤드라인제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "헤드라인제주"
+   ],
    "outlets": [
     "헤드라인제주"
    ],
@@ -305,6 +533,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430290",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -316,6 +547,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430289",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -327,6 +561,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430288",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -338,6 +575,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430287",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -349,6 +589,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430286",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -360,6 +603,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430285",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -371,6 +617,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430284",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -382,6 +631,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430281",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -393,6 +645,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430280",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -404,6 +659,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430279",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -415,6 +673,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430278",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -426,6 +687,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430277",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -437,6 +701,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430276",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -448,6 +715,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430275",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -459,6 +729,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430274",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -466,21 +739,13 @@
    "sec": "사건사고/기타"
   },
   {
-   "t": "남원읍지역사회보장협의체, 워크숍 개최",
-   "link": "https://www.newsjeju.net/news/articleView.html?idxno=430273",
-   "src": "뉴스제주",
-   "d": "2026-12-24",
-   "outlets": [
-    "뉴스제주"
-   ],
-   "n": 1,
-   "sec": "복지/사회서비스"
-  },
-  {
    "t": "우리집 산타는 출근하지 않는다",
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430272",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -492,6 +757,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430271",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -503,6 +771,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430270",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -514,6 +785,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430269",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -525,6 +799,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430261",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -536,6 +813,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430267",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -547,6 +827,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430266",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -558,6 +841,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430265",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -569,6 +855,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430264",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -580,6 +869,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430263",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -591,6 +883,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430262",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -602,6 +897,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430260",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -613,6 +911,9 @@
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430259",
    "src": "뉴스제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
    "outlets": [
     "뉴스제주"
    ],
@@ -624,6 +925,9 @@
    "link": "https://www.jejusori.net/news/articleView.html?idxno=509552",
    "src": "제주의소리",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주의소리"
+   ],
    "outlets": [
     "제주의소리"
    ],
@@ -635,6 +939,9 @@
    "link": "https://www.jejusori.net/news/articleView.html?idxno=509557",
    "src": "제주의소리",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주의소리"
+   ],
    "outlets": [
     "제주의소리"
    ],
@@ -646,6 +953,9 @@
    "link": "https://www.jejusori.net/news/articleView.html?idxno=509555",
    "src": "제주의소리",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주의소리"
+   ],
    "outlets": [
     "제주의소리"
    ],
@@ -657,6 +967,9 @@
    "link": "https://www.jejusori.net/news/articleView.html?idxno=509554",
    "src": "제주의소리",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주의소리"
+   ],
    "outlets": [
     "제주의소리"
    ],
@@ -668,6 +981,9 @@
    "link": "https://www.jejusori.net/news/articleView.html?idxno=509553",
    "src": "제주의소리",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주의소리"
+   ],
    "outlets": [
     "제주의소리"
    ],
@@ -679,6 +995,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307660",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -690,6 +1009,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307659",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -701,6 +1023,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307656",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -712,6 +1037,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307651",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -723,6 +1051,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307650",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -734,6 +1065,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307636",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -745,6 +1079,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307644",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -756,6 +1093,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307643",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -767,6 +1107,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307639",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -778,6 +1121,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307638",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -789,6 +1135,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307635",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -800,6 +1149,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307634",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -811,6 +1163,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307633",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -822,6 +1177,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307632",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -833,6 +1191,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307631",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -844,6 +1205,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307629",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -855,6 +1219,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307628",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -862,21 +1229,13 @@
    "sec": "문화/관광/스포츠"
   },
   {
-   "t": "[전문]정부의 ‘제주 홀대’ 공공기관 이전 결정을 규탄한다!",
-   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307627",
-   "src": "뉴스N제주",
-   "d": "2026-12-24",
-   "outlets": [
-    "뉴스N제주"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
    "t": "[특별 기고]도내 민박업, 허점투성이 관리체계 보완 시급",
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307626",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -888,6 +1247,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307625",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -899,6 +1261,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307622",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -910,6 +1275,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307620",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -921,6 +1289,9 @@
    "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307616",
    "src": "뉴스N제주",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "뉴스N제주"
+   ],
    "outlets": [
     "뉴스N제주"
    ],
@@ -932,6 +1303,9 @@
    "link": "http://www.jejunews.com/news/articleView.html?idxno=2229642",
    "src": "제주일보",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주일보"
+   ],
    "outlets": [
     "제주일보"
    ],
@@ -943,6 +1317,9 @@
    "link": "http://www.jejunews.com/news/articleView.html?idxno=2229639",
    "src": "제주일보",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주일보"
+   ],
    "outlets": [
     "제주일보"
    ],
@@ -954,6 +1331,9 @@
    "link": "http://www.jejunews.com/news/articleView.html?idxno=2229613",
    "src": "제주일보",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주일보"
+   ],
    "outlets": [
     "제주일보"
    ],
@@ -965,6 +1345,9 @@
    "link": "http://www.jejunews.com/news/articleView.html?idxno=2229632",
    "src": "제주일보",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "제주일보"
+   ],
    "outlets": [
     "제주일보"
    ],
@@ -976,6 +1359,9 @@
    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438633",
    "src": "daily.hankooki.com",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "daily.hankooki.com"
+   ],
    "outlets": [
     "daily.hankooki.com"
    ],
@@ -987,6 +1373,9 @@
    "link": "https://www.ytn.co.kr/_ln/0115_202612240231492991",
    "src": "YTN",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "YTN"
+   ],
    "outlets": [
     "YTN"
    ],
@@ -998,6 +1387,9 @@
    "link": "https://www.ytn.co.kr/_ln/0115_202612240114088432",
    "src": "YTN",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "YTN"
+   ],
    "outlets": [
     "YTN"
    ],
@@ -1009,6 +1401,9 @@
    "link": "https://www.ilyosisa.co.kr/news/article.html?no=259779",
    "src": "ilyosisa.co.kr",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "ilyosisa.co.kr"
+   ],
    "outlets": [
     "ilyosisa.co.kr"
    ],
@@ -1020,6 +1415,9 @@
    "link": "https://view.asiae.co.kr/article/2026122400410329622",
    "src": "view.asiae.co.kr",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "view.asiae.co.kr"
+   ],
    "outlets": [
     "view.asiae.co.kr"
    ],
@@ -1031,6 +1429,9 @@
    "link": "http://www.kdfnews.com/news/articleView.html?idxno=192712",
    "src": "kdfnews.com",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "kdfnews.com"
+   ],
    "outlets": [
     "kdfnews.com"
    ],
@@ -1042,6 +1443,9 @@
    "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98667",
    "src": "thefairnews.co.kr",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "thefairnews.co.kr"
+   ],
    "outlets": [
     "thefairnews.co.kr"
    ],
@@ -1053,6 +1457,9 @@
    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088287",
    "src": "newsclaim.co.kr",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "newsclaim.co.kr"
+   ],
    "outlets": [
     "newsclaim.co.kr"
    ],
@@ -1064,6 +1471,9 @@
    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791696",
    "src": "gukjenews.com",
    "d": "2026-12-24",
+   "outlets_prev": [
+    "gukjenews.com"
+   ],
    "outlets": [
     "gukjenews.com"
    ],
@@ -1071,15 +1481,620 @@
    "sec": "안전/민원행정"
   },
   {
+   "t": "[이원후 세상이 보이는 심리상담실 칼럼](26)그만하자, 후회",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307591",
+   "src": "뉴스N제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스N제주"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "[종합] 제주대 학생총회, '재소집' 밤샘 진통 끝 '탄핵소추 규탄' 결의안 가결",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604356",
+   "src": "헤드라인제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "헤드라인제주"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "마을의 역사와 문화, 주민의 일상에서 찾은 제주 마을의 힘",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604351",
+   "src": "헤드라인제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "헤드라인제주"
+   ],
+   "n": 1,
+   "sec": "문화/관광/스포츠"
+  },
+  {
+   "t": "정부의 제주 홀대, 도정과 지역 정치권은 또 눈치만 볼 것인가",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604352",
+   "src": "헤드라인제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "헤드라인제주"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "제주, 마침내 '상급종합병원 시대' 개막…제주대병원 첫 지정",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604353",
+   "src": "헤드라인제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "헤드라인제주"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "구좌읍, '주민자치센터 프로그램 발표회 및 송년의 밤' 행사 개최",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604355",
+   "src": "헤드라인제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "헤드라인제주"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "제주 새별오름 옆에 360억 농어촌휴양단지 추진",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509614",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "1차산업"
+  },
+  {
+   "t": "최악 성적표 받아든 위성곤 지사, 청와대·총리 만나 항의",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509613",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "신산업/AX"
+  },
+  {
+   "t": "가수 박서진도 참여…밀라노 가는 제주 민화·불화展",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509612",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "문화/관광/스포츠"
+  },
+  {
+   "t": "[특별기고] 인구수 넘어, 헌법의 정신으로 제주를 보라",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509611",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "청년들의 담금질, 제주 미래를 벼리다",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509598",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "올해를 조금 덜 자책하며 보내는 법",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509181",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "[기고] 제주도는 국가균형발전 대상에서 소외된 것인가?",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509610",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "고쳐 쓰고 싶은데 고칠 곳 없다? ‘그럼 우리가 해보자’",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509608",
+   "src": "제주의소리",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주의소리"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "[현장]“174곳 중 제주 단 1곳…국가균형성장 원칙 어디 갔나” 제주 11개 단체 강력 반발",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307669",
+   "src": "뉴스N제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스N제주"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "제주시, 점심시간 주·정차 단속 유예 3시간 유지 추진…골목상권 살리기",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307667",
+   "src": "뉴스N제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스N제주"
+   ],
+   "n": 1,
+   "sec": "안전/민원행정"
+  },
+  {
+   "t": "제주도 공무원·공무직노조 “이전기관 단 1곳…도정도 유치 실패 돌아봐야”",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307664",
+   "src": "뉴스N제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스N제주"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "전공노 제주 3개 지부 “공공기관 이전 제주 홀대…선정 기준 공개하라”",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307662",
+   "src": "뉴스N제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스N제주"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "제주 리듬체조의 새로운 역사,  5학년 김지안 전국 정상에 오르다",
+   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307661",
+   "src": "뉴스N제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스N제주"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "해변 크리스마스트리에서 “찰칵“",
+   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229656",
+   "src": "제주일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주일보"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "겨울에 즐기는 낚시 체험",
+   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229655",
+   "src": "제주일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주일보"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "햇볕을 즐기는 가마우지 무리",
+   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229654",
+   "src": "제주일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주일보"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "제주시, 10년 이상된 공동주택 개·보수 비용 지원",
+   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229633",
+   "src": "제주일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주일보"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "실종 신고 허위 종결한 전직 경찰, 13세 아동 사건도 ‘사망’ 처리",
+   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229630",
+   "src": "제주일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주일보"
+   ],
+   "n": 1,
+   "sec": "안전/민원행정"
+  },
+  {
+   "t": "[기자수첩] 정부는 왜 제주의 미래를 '관광'에 가두는가",
+   "link": "https://www.newsjeju.net/news/articleView.html?idxno=430292",
+   "src": "뉴스제주",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스제주"
+   ],
+   "n": 1,
+   "sec": "문화/관광/스포츠"
+  },
+  {
+   "t": "제주대 학생총회 파행 후폭풍.. 국힘 \"대학 학생자치는 정치권 인재 양...",
+   "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69089?feed=na",
+   "src": "JIBS",
+   "d": "2026-12-24",
+   "outlets": [
+    "JIBS"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "부산대 학생회장은 회칙을 꺼냈고, 제주대 학생들은 학생회장 탄핵을 꺼...",
+   "link": "https://www.imaeil.com/page/view/2026122410075173998",
+   "src": "imaeil.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "imaeil.com"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "김도영 제주개발공사 사장 “‘제2의 창업정신’으로 제주삼다수 30주년...",
+   "link": "https://sports.donga.com/economy/article/all/20261224/135260495/1",
+   "src": "동아일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "동아일보"
+   ],
+   "n": 1,
+   "sec": "창업/경제"
+  },
+  {
+   "t": "고사목 사이로 어린나무 자랐다… 한라산 구상나무 숲 2006년 이후 첫 증...",
+   "link": "https://www.fnnews.com/news/202612240950008599",
+   "src": "fnnews.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "fnnews.com"
+   ],
+   "n": 1,
+   "sec": "환경/에너지"
+  },
+  {
+   "t": "제주도교육청, 가족과 함께하는 건강 식습관 실천 달력 보급",
+   "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403693",
+   "src": "제주도민일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주도민일보"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "눈길·안개 낀 제주 중산간 도로, 실시간 확인",
+   "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403699",
+   "src": "제주도민일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주도민일보"
+   ],
+   "n": 1,
+   "sec": "안전/민원행정"
+  },
+  {
+   "t": "총학생회장 배제하고 탄핵소추 규탄…오늘 새벽 제주대에서 벌어진 일",
+   "link": "https://www.wikitree.co.kr/articles/1186023",
+   "src": "wikitree.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "wikitree.co.kr"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "제주 중증 환자들 수도권 원정 진료 부담 던다",
+   "link": "https://www.segye.com/newsView/20261224504091?OutUrl=naver",
+   "src": "segye.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "segye.com"
+   ],
+   "n": 1,
+   "sec": "복지/사회서비스"
+  },
+  {
+   "t": "편성위도 없이 버티던 제주방송, 결국 '고발'…지역민방 8곳 '철퇴'",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=682318",
+   "src": "bloter.net",
+   "d": "2026-12-24",
+   "outlets": [
+    "bloter.net"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "21년 만에 열린 제주대 대면 학생총회 후폭풍…총학생회장 탄핵 추진",
+   "link": "https://www.news1.kr/local/jeju/6397571",
+   "src": "뉴스1",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스1"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "제주 학생들, 학교 인권정책 직접 제안한다",
+   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725894",
+   "src": "newsfreezone.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "newsfreezone.co.kr"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "제주대 문승환씨 '대한민국 인재상' 선정",
+   "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403697",
+   "src": "제주도민일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주도민일보"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "제주∼칭다오 화물항로 새 협약…재정지원 100억원 한도",
+   "link": "https://www.newsis.com/view/NISX20261224_0003922486",
+   "src": "뉴시스",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴시스"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "제주 바다, 크리스마스로 빛났다 ... '제주 비치 크리스마스' 성료",
+   "link": "https://www.mediajeju.com/news/articleView.html?idxno=368108",
+   "src": "mediajeju.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "mediajeju.com"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "제주도 '먹깨비' 크리스마스 이벤트",
+   "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403696",
+   "src": "제주도민일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주도민일보"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "예멘 난민의 제주살이 기록한 제주대… 한성대와 '이주와 공존' 공동연...",
+   "link": "https://www.fnnews.com/news/202612240943200531",
+   "src": "fnnews.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "fnnews.com"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "이승훈 제주자치경찰, 행안부 장관 표창",
+   "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403694",
+   "src": "제주도민일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "제주도민일보"
+   ],
+   "n": 1,
+   "sec": "안전/민원행정"
+  },
+  {
+   "t": "15층 건물이 들어선 뒤 도민에게 어떤 탑동이 남는가",
+   "link": "https://www.mediajeju.com/news/articleView.html?idxno=368106",
+   "src": "mediajeju.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "mediajeju.com"
+   ],
+   "n": 1,
+   "sec": "1차산업"
+  },
+  {
+   "t": "제주, 공공기관 이전 '강력 반발'... '홀대론' '패싱' 불만 봇물",
+   "link": "http://www.inews24.com/view/9991636",
+   "src": "inews24.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "inews24.com"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "\"제주 중산간 도로 눈 얼마 쌓였나\"…CCTV로 확인한다",
+   "link": "https://www.news1.kr/local/jeju/6397534",
+   "src": "뉴스1",
+   "d": "2026-12-24",
+   "outlets": [
+    "뉴스1"
+   ],
+   "n": 1,
+   "sec": "안전/민원행정"
+  },
+  {
+   "t": "울지 마, 제주… 공공기관 1곳보다 중요한 ‘5극 3특’의 약속",
+   "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69087?feed=na",
+   "src": "JIBS",
+   "d": "2026-12-24",
+   "outlets": [
+    "JIBS"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "[기자의눈] 민주당에 몰아준 제주의 표, 돌아온 것은 참담한 성적표",
+   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010009973",
+   "src": "asiatoday.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "asiatoday.co.kr"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "“참담하다…면목이 없다”…도정·정치권 뭐했나?",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747142&ref=A",
+   "src": "news.kbs.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "news.kbs.co.kr"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "새벽 5시 손 든 제주대생 559명… '조희대 탄핵소추 규탄' [초유의 대법...",
+   "link": "https://www.fnnews.com/news/202612240726084474",
+   "src": "fnnews.com",
+   "d": "2026-12-24",
+   "outlets": [
+    "fnnews.com"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
+   "t": "'30년 유령 건물' 제주 카지노 호텔…177억에 사들인 새 주인 정체",
+   "link": "https://realty.chosun.com/site/data/html_dir/2026/12/23/2026122301715.html",
+   "src": "조선일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "조선일보"
+   ],
+   "n": 1,
+   "sec": "문화/관광/스포츠"
+  },
+  {
+   "t": "[인터뷰] 이은영 제주 성평등여성정책관 “성평등, 행정의 일상으로 자...",
+   "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286015",
+   "src": "womennews.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "womennews.co.kr"
+   ],
+   "n": 1,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "“바다와 숲을 함께 걷는 길”…남원포구서 쇠소깍 잇는 올레 5코스",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=428942",
+   "src": "vegannews.co.kr",
+   "d": "2026-12-24",
+   "outlets": [
+    "vegannews.co.kr"
+   ],
+   "n": 1,
+   "sec": "환경/에너지"
+  },
+  {
+   "t": "이전 기관 적은 경남-제주 “홀대받아”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261224/135258634/2",
+   "src": "동아일보",
+   "d": "2026-12-24",
+   "outlets": [
+    "동아일보"
+   ],
+   "n": 1,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "세계가 찾는 제주감귤박람회 만든다…2027년 국제화 승부수, 관람객 불편 개선이 출발점",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15cU9yTmppMXp1YUlFTzZFSG1EdHJjLS1mRWhDSmZ2MG94cnh1TVVXdHZIb3ZHc2JyOEU0c3huVUxCSktBZ3J2WEJSNnhfeFpNTzFvOEdEU0xIbGM5TWJES2kxNUQzVThu?oc=5",
+   "src": "복지TV부울경방송",
+   "d": "2026-12-24",
+   "outlets": [
+    "복지TV부울경방송"
+   ],
+   "n": 1,
+   "sec": "1차산업"
+  },
+  {
+   "t": "해양교육원 제주분원, 12개월간 이어온 제주 사랑 실천 : 네이버 블로그",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDNPRUVaUUVHeUt3UHVVLXRKTWhid21KV0h0YWZsNE1JbWlGOUtNUG11N1BiT2x4eHNZNG5fZUZ1Vy1vT0RMWlM0X2hJMl9PTHd1RFJKNTFzQzlkcVBVWkpMRGpGWm1IVV9UZlA2NmNHaFF3QjQ3bDBGb2ZyOXl4RS1xU3JVZ3lqWkhQVDhhSQ?oc=5",
+   "src": "Naver Blog",
+   "d": "2026-12-24",
+   "outlets": [
+    "Naver Blog"
+   ],
+   "n": 1,
+   "sec": "교육/청년"
+  },
+  {
    "t": "강원농협, 우박 피해 제주 감귤농가 돕기 나서…하나로마트 공동구매 추진",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pS2tvT3VsOVlwaUtnemFPVERRVXpqLWJpcW55RXo4U1dFNDNzZVN2Y3B5b2lsSllrQXVLZHFvdmM5dmtzNTlqcjFBbk4xM2d5YzRfMTNBd2xOWmxyM1FVR1psLVNoTzd1RVNYZA?oc=5",
    "src": "농수축산신문",
    "d": "2026-12-23",
    "outlets_prev": [
+    "농수축산신문",
     "연합뉴스",
     "농민신문",
     "불교IN",
-    "농수축산신문",
     "뉴스1",
     "미디어인뉴스",
     "이뉴스투데이",
@@ -1127,17 +2142,66 @@
    "sec": "1차산업"
   },
   {
+   "t": "공공기관 174곳 중 제주엔 단 1곳…“떠나는 청년 현실 외면”",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509581",
+   "src": "제주의소리",
+   "d": "2026-12-23",
+   "outlets_prev": [
+    "뉴스제주",
+    "JIBS",
+    "제주일보",
+    "제주의소리",
+    "samdailbo.com",
+    "KBS 뉴스",
+    "제주도민일보",
+    "경향신문"
+   ],
+   "outlets": [
+    "제주의소리",
+    "뉴스제주",
+    "JIBS",
+    "제주일보",
+    "samdailbo.com",
+    "KBS 뉴스",
+    "제주도민일보",
+    "경향신문"
+   ],
+   "n": 9,
+   "sec": "사건사고/기타"
+  },
+  {
+   "t": "제주 분산에너지 특화지역 4개 모델 추가 지정…남는 태양광 전기 주민 소득으로",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mcDBZZ2hYRUUwTm5VMHFqaS1fVmN6clFkcHhOVWxOak5fWXY3QkxRWElXRXZkR1hhVlVtb1V0M3RzMDB0Tlp2TzZGaHZibzVERWpKZjNnYm00d2JCSXJDTWlEVXUyRWlpQ3lZ0gFuQVVfeXFMTzJSSVp0SXdFZVNPWlRjSXRjZEg2NW9Wd2ctbU9qNVdnYmM3OWRLZmdNNlpjM2RERTlFamRXVWdaeVVLbmRnWVdLbHdUcUlENVR2Tnh3aGdjSU5qcjdna0lSVzYxd1ZrUHprNXpPU0E?oc=5",
+   "src": "제주뉴스",
+   "d": "2026-12-23",
+   "outlets_prev": [
+    "제주뉴스"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "뉴스제주",
+    "제주매일",
+    "신아일보",
+    "news.kbs.co.kr",
+    "BBS불교방송",
+    "제주뉴스",
+    "더최고신문"
+   ],
+   "n": 8,
+   "sec": "환경/에너지"
+  },
+  {
    "t": "[제주경제소식] '세계 섬 축제' 미식 체험 수익금 전액 기부",
    "link": "https://www.news1.kr/local/jeju/6396876",
    "src": "뉴스1",
    "d": "2026-12-23",
    "outlets_prev": [
+    "뉴스1",
     "헤드라인제주",
     "뉴스제주",
     "제주의소리",
     "jejumaeil.net",
     "news.bbsi.co.kr",
-    "뉴스1",
     "제주매일",
     "지금제주"
    ],
@@ -1239,28 +2303,6 @@
    "sec": "사건사고/기타"
   },
   {
-   "t": "공공기관 174곳 중 제주엔 단 1곳…“떠나는 청년 현실 외면”",
-   "link": "https://www.jejusori.net/news/articleView.html?idxno=509581",
-   "src": "제주의소리",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주의소리",
-    "samdailbo.com"
-   ],
-   "outlets": [
-    "뉴스제주",
-    "JIBS",
-    "제주일보",
-    "제주의소리",
-    "samdailbo.com",
-    "KBS 뉴스",
-    "제주도민일보",
-    "경향신문"
-   ],
-   "n": 8,
-   "sec": "사건사고/기타"
-  },
-  {
    "t": "성난 제주도의회 \"공공기관 이전 계획, 충격과 허탈...전면 재검토하라\"",
    "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604306",
    "src": "헤드라인제주",
@@ -1295,7 +2337,9 @@
     "weeklytrade.co.kr",
     "제주일보",
     "월간친환경",
-    "제주뉴스"
+    "제주뉴스",
+    "헤드라인제주",
+    "라이브제주 LIVEJEJU"
    ],
    "outlets": [
     "weeklytrade.co.kr",
@@ -1325,9 +2369,10 @@
     "뉴스1",
     "동아일보",
     "제민일보",
-    "제주일보"
+    "제주일보",
+    "제주도민일보"
    ],
-   "n": 5,
+   "n": 6,
    "sec": "사건사고/기타"
   },
   {
@@ -1336,9 +2381,9 @@
    "src": "jejumaeil.net",
    "d": "2026-12-23",
    "outlets_prev": [
+    "jejumaeil.net",
     "제주도민일보",
     "제주일보",
-    "jejumaeil.net",
     "제주매일",
     "뉴스1"
    ],
@@ -1361,7 +2406,8 @@
     "헤드라인제주",
     "제주일보",
     "fnnews.com",
-    "경향신문"
+    "경향신문",
+    "제주환경일보"
    ],
    "outlets": [
     "헤드라인제주",
@@ -1382,7 +2428,8 @@
     "sisajournal.com",
     "samdailbo.com",
     "헤드라인제주",
-    "제주도민일보"
+    "제주도민일보",
+    "news.bbsi.co.kr"
    ],
    "outlets": [
     "sisajournal.com",
@@ -1400,9 +2447,11 @@
    "src": "헤드라인제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "연합뉴스",
     "헤드라인제주",
-    "뉴스제주"
+    "연합뉴스",
+    "뉴스제주",
+    "제주의소리",
+    "뉴스N제주"
    ],
    "outlets": [
     "헤드라인제주",
@@ -1413,6 +2462,27 @@
    ],
    "n": 5,
    "sec": "환경/에너지"
+  },
+  {
+   "t": "'편성 규약 미흡' 지역민방 8개사, 각 과징금 5000만원…제주방송 형사...",
+   "link": "https://www.newsis.com/view/NISX20261223_0003921894",
+   "src": "뉴시스",
+   "d": "2026-12-23",
+   "outlets_prev": [
+    "뉴시스",
+    "zdnet.co.kr",
+    "dailian.co.kr",
+    "뉴스1"
+   ],
+   "outlets": [
+    "뉴시스",
+    "zdnet.co.kr",
+    "dailian.co.kr",
+    "뉴스1",
+    "news.jtbc.co.kr"
+   ],
+   "n": 5,
+   "sec": "사건사고/기타"
   },
   {
    "t": "롯데면세점, 제주공항점에 샤넬 화장품 매장 오픈…프랑스 니치 향수 라...",
@@ -1500,8 +2570,8 @@
    "src": "제주일보",
    "d": "2026-12-23",
    "outlets_prev": [
-    "제주의소리",
     "제주일보",
+    "제주의소리",
     "jejumaeil.net",
     "연합뉴스"
    ],
@@ -1510,26 +2580,6 @@
     "제주의소리",
     "jejumaeil.net",
     "연합뉴스"
-   ],
-   "n": 4,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "'편성 규약 미흡' 지역민방 8개사, 각 과징금 5000만원…제주방송 형사...",
-   "link": "https://www.newsis.com/view/NISX20261223_0003921894",
-   "src": "뉴시스",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "zdnet.co.kr",
-    "dailian.co.kr",
-    "뉴스1",
-    "뉴시스"
-   ],
-   "outlets": [
-    "뉴시스",
-    "zdnet.co.kr",
-    "dailian.co.kr",
-    "뉴스1"
    ],
    "n": 4,
    "sec": "사건사고/기타"
@@ -1542,7 +2592,8 @@
    "outlets_prev": [
     "헤드라인제주",
     "뉴스제주",
-    "경향신문"
+    "경향신문",
+    "연합뉴스"
    ],
    "outlets": [
     "헤드라인제주",
@@ -1561,7 +2612,8 @@
    "outlets_prev": [
     "jejumaeil.net",
     "제주매일",
-    "파이낸셜뉴스"
+    "파이낸셜뉴스",
+    "미디어제주"
    ],
    "outlets": [
     "jejumaeil.net",
@@ -1573,18 +2625,41 @@
    "sec": "사건사고/기타"
   },
   {
-   "t": "제주 이전 공공기관 ‘한국문화관광연구원’ 1곳…도지사 “수용 불가”",
-   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746786&ref=A",
-   "src": "news.kbs.co.kr",
+   "t": "[속보] 제주도, 공공기관 유치 '마사회.공항공사' 실패...\"참담한 결과\"",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604278",
+   "src": "헤드라인제주",
    "d": "2026-12-23",
+   "outlets_prev": [
+    "헤드라인제주",
+    "jemin.com",
+    "제주일보"
+   ],
    "outlets": [
-    "한라일보",
-    "traveltimes.co.kr",
-    "news.kbs.co.kr",
-    "여행신문"
+    "헤드라인제주",
+    "jemin.com",
+    "제주일보",
+    "연합뉴스"
    ],
    "n": 4,
-   "sec": "문화/관광/스포츠"
+   "sec": "1차산업"
+  },
+  {
+   "t": "제주도, 우박 피해농가에 64억 지원…875억 특별융자",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55aFVJaWtTWGxaVzAzQUFPTmxBZ0ZiSVhzNElPTUNUcm1rdHlpOVBVdFhVaFBYSXRZZFhCaGVha0dJdzJjeWhOMmZtNFIwVk1iLTJoaEpwS3dhQQ?oc=5",
+   "src": "농민신문",
+   "d": "2026-12-23",
+   "outlets_prev": [
+    "제주환경일보",
+    "농민신문"
+   ],
+   "outlets": [
+    "농민신문",
+    "제주환경일보",
+    "연합뉴스",
+    "제주팟닷컴"
+   ],
+   "n": 4,
+   "sec": "1차산업"
   },
   {
    "t": "제주도, 밤에 아픈 아이 진료비 부담 던다…달빛어린이병원 지원 내년에도 계속",
@@ -1659,24 +2734,6 @@
    "sec": "1차산업"
   },
   {
-   "t": "[속보] 제주도, 공공기관 유치 '마사회.공항공사' 실패...\"참담한 결과\"",
-   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604278",
-   "src": "헤드라인제주",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "헤드라인제주",
-    "jemin.com",
-    "제주일보"
-   ],
-   "outlets": [
-    "헤드라인제주",
-    "jemin.com",
-    "제주일보"
-   ],
-   "n": 3,
-   "sec": "1차산업"
-  },
-  {
    "t": "제주안덕농협, 하나로마트 공익기금 540만 원 기탁",
    "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334250",
    "src": "aflnews.co.kr",
@@ -1736,8 +2793,8 @@
    "src": "뉴스제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주",
     "뉴스제주",
+    "헤드라인제주",
     "DWBNEWS"
    ],
    "outlets": [
@@ -1755,7 +2812,8 @@
    "d": "2026-12-23",
    "outlets_prev": [
     "aflnews.co.kr",
-    "뉴스제주"
+    "뉴스제주",
+    "뉴스N제주"
    ],
    "outlets": [
     "aflnews.co.kr",
@@ -1772,7 +2830,8 @@
    "d": "2026-12-23",
    "outlets_prev": [
     "헤드라인제주",
-    "연합뉴스"
+    "연합뉴스",
+    "뉴스제주"
    ],
    "outlets": [
     "헤드라인제주",
@@ -1788,8 +2847,9 @@
    "src": "뉴스N제주",
    "d": "2026-12-23",
    "outlets_prev": [
+    "뉴스N제주",
     "헤드라인제주",
-    "뉴스N제주"
+    "제주의소리"
    ],
    "outlets": [
     "뉴스N제주",
@@ -1805,12 +2865,14 @@
    "src": "뉴스N제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "뉴스N제주"
-   ],
-   "outlets": [
     "제주일보",
     "헤드라인제주",
     "뉴스N제주"
+   ],
+   "outlets": [
+    "뉴스N제주",
+    "제주일보",
+    "헤드라인제주"
    ],
    "n": 3,
    "sec": "정치/행정"
@@ -1822,7 +2884,8 @@
    "d": "2026-12-23",
    "outlets_prev": [
     "뉴스N제주",
-    "지금제주"
+    "지금제주",
+    "타임뉴스"
    ],
    "outlets": [
     "뉴스N제주",
@@ -1838,7 +2901,9 @@
    "src": "헤드라인제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주"
+    "헤드라인제주",
+    "뉴스N제주",
+    "제주환경일보"
    ],
    "outlets": [
     "헤드라인제주",
@@ -1854,7 +2919,9 @@
    "src": "ablenews.co.kr",
    "d": "2026-12-23",
    "outlets_prev": [
-    "ablenews.co.kr"
+    "ablenews.co.kr",
+    "헤드라인제주",
+    "뉴스N제주"
    ],
    "outlets": [
     "ablenews.co.kr",
@@ -1863,6 +2930,56 @@
    ],
    "n": 3,
    "sec": "교육/청년"
+  },
+  {
+   "t": "한경농협, 노지감귤 8.8톤 괌 수출 선적식 개최",
+   "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334256",
+   "src": "aflnews.co.kr",
+   "d": "2026-12-23",
+   "outlets_prev": [
+    "aflnews.co.kr",
+    "뉴스N제주"
+   ],
+   "outlets": [
+    "aflnews.co.kr",
+    "뉴스N제주",
+    "농민신문"
+   ],
+   "n": 3,
+   "sec": "1차산업"
+  },
+  {
+   "t": "남아도는 태양광 전기 \"이웃에 판다\"",
+   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229679",
+   "src": "제주일보",
+   "d": "2026-12-23",
+   "outlets_prev": [
+    "제주일보",
+    "포쓰저널"
+   ],
+   "outlets": [
+    "제주일보",
+    "포쓰저널",
+    "제주매일"
+   ],
+   "n": 3,
+   "sec": "환경/에너지"
+  },
+  {
+   "t": "민주당 제주도당도 반발…“공공기관 이전 결과 받아들이기 어려워”",
+   "link": "https://www.newsjeju.net/news/articleView.html?idxno=430247",
+   "src": "뉴스제주",
+   "d": "2026-12-23",
+   "outlets_prev": [
+    "뉴스제주"
+   ],
+   "outlets": [
+    "뉴스제주",
+    "inews24.com",
+    "아이뉴스24"
+   ],
+   "n": 3,
+   "sec": "정치/행정"
   },
   {
    "t": "서귀포시, 2027년 재정집행 속도전…5225억 원 조기 집행 준비",
@@ -1924,22 +3041,6 @@
    "outlets": [
     "뉴스N제주",
     "aflnews.co.kr"
-   ],
-   "n": 2,
-   "sec": "1차산업"
-  },
-  {
-   "t": "한경농협, 노지감귤 8.8톤 괌 수출 선적식 개최",
-   "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334256",
-   "src": "aflnews.co.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "aflnews.co.kr",
-    "뉴스N제주"
-   ],
-   "outlets": [
-    "aflnews.co.kr",
-    "뉴스N제주"
    ],
    "n": 2,
    "sec": "1차산업"
@@ -2094,8 +3195,8 @@
    "src": "뉴스N제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주",
-    "뉴스N제주"
+    "뉴스N제주",
+    "헤드라인제주"
    ],
    "outlets": [
     "뉴스N제주",
@@ -2158,8 +3259,8 @@
    "src": "뉴스N제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주",
-    "뉴스N제주"
+    "뉴스N제주",
+    "헤드라인제주"
    ],
    "outlets": [
     "뉴스N제주",
@@ -2206,8 +3307,8 @@
    "src": "뉴스N제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "뉴스제주",
-    "뉴스N제주"
+    "뉴스N제주",
+    "뉴스제주"
    ],
    "outlets": [
     "뉴스N제주",
@@ -2222,8 +3323,8 @@
    "src": "news.bbsi.co.kr",
    "d": "2026-12-23",
    "outlets_prev": [
-    "뉴스제주",
-    "news.bbsi.co.kr"
+    "news.bbsi.co.kr",
+    "뉴스제주"
    ],
    "outlets": [
     "news.bbsi.co.kr",
@@ -2350,8 +3451,8 @@
    "src": "조선일보",
    "d": "2026-12-23",
    "outlets_prev": [
-    "jemin.com",
-    "조선일보"
+    "조선일보",
+    "jemin.com"
    ],
    "outlets": [
     "조선일보",
@@ -2414,7 +3515,8 @@
    "src": "헤드라인제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주"
+    "헤드라인제주",
+    "제주환경일보"
    ],
    "outlets": [
     "헤드라인제주",
@@ -2429,7 +3531,8 @@
    "src": "헤드라인제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주"
+    "헤드라인제주",
+    "뉴스N제주"
    ],
    "outlets": [
     "헤드라인제주",
@@ -2444,7 +3547,8 @@
    "src": "헤드라인제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주"
+    "헤드라인제주",
+    "뉴스N제주"
    ],
    "outlets": [
     "헤드라인제주",
@@ -2459,7 +3563,8 @@
    "src": "헤드라인제주",
    "d": "2026-12-23",
    "outlets_prev": [
-    "헤드라인제주"
+    "헤드라인제주",
+    "뉴스N제주"
    ],
    "outlets": [
     "헤드라인제주",
@@ -2469,28 +3574,17 @@
    "sec": "교육/청년"
   },
   {
-   "t": "남아도는 태양광 전기 \"이웃에 판다\"",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229679",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보",
-    "포쓰저널"
-   ],
-   "n": 2,
-   "sec": "환경/에너지"
-  },
-  {
    "t": "기대 부푼 세종·전북, 침울한 경남·제주",
    "link": "https://www.khan.co.kr/article/202612232052015",
    "src": "경향신문",
    "d": "2026-12-23",
-   "outlets": [
+   "outlets_prev": [
     "한국경제",
     "경향신문"
+   ],
+   "outlets": [
+    "경향신문",
+    "한국경제"
    ],
    "n": 2,
    "sec": "사건사고/기타"
@@ -2501,7 +3595,8 @@
    "src": "mediajeju.com",
    "d": "2026-12-23",
    "outlets_prev": [
-    "mediajeju.com"
+    "mediajeju.com",
+    "미디어제주"
    ],
    "outlets": [
     "mediajeju.com",
@@ -2515,6 +3610,10 @@
    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746844&ref=A",
    "src": "news.kbs.co.kr",
    "d": "2026-12-23",
+   "outlets_prev": [
+    "news.kbs.co.kr",
+    "KBS 뉴스"
+   ],
    "outlets": [
     "news.kbs.co.kr",
     "KBS 뉴스"
@@ -2527,6 +3626,10 @@
    "link": "https://jejumbc.com/NewsArticle/880668",
    "src": "jejumbc.com",
    "d": "2026-12-23",
+   "outlets_prev": [
+    "jejumbc.com",
+    "제주MBC"
+   ],
    "outlets": [
     "jejumbc.com",
     "제주MBC"
@@ -2539,6 +3642,10 @@
    "link": "https://www.edaily.co.kr/News/Read?newsId=05366086645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "src": "edaily.co.kr",
    "d": "2026-12-23",
+   "outlets_prev": [
+    "edaily.co.kr",
+    "이데일리"
+   ],
    "outlets": [
     "edaily.co.kr",
     "이데일리"
@@ -2547,28 +3654,44 @@
    "sec": "사건사고/기타"
   },
   {
-   "t": "제주도, 우박 피해농가에 64억 지원…875억 특별융자",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55aFVJaWtTWGxaVzAzQUFPTmxBZ0ZiSVhzNElPTUNUcm1rdHlpOVBVdFhVaFBYSXRZZFhCaGVha0dJdzJjeWhOMmZtNFIwVk1iLTJoaEpwS3dhQQ?oc=5",
-   "src": "농민신문",
-   "d": "2026-12-23",
-   "outlets": [
-    "제주환경일보",
-    "농민신문"
-   ],
-   "n": 2,
-   "sec": "1차산업"
-  },
-  {
    "t": "제주씨그랜트센터, ‘2026 제주 해양수산 AI융합전략 포럼’ 개최",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85X0d3UVRxQl9oWVpMTGVTeXE2V3l3aEczTHB3UXlibHUwYWtwbkRvb1NmRzktdmlsMllibU12ak9wODh3TGNhVE1DVENOS09LZU9rbWZZekxfM3FSRTBySzdLaHI0eklWb1c0NlRB?oc=5",
    "src": "지금제주",
    "d": "2026-12-23",
-   "outlets": [
+   "outlets_prev": [
     "삼다일보",
     "지금제주"
    ],
+   "outlets": [
+    "지금제주",
+    "삼다일보"
+   ],
    "n": 2,
    "sec": "정치/행정"
+  },
+  {
+   "t": "제주도의회 재정경제포럼, 제주시설관리공단 이관 준비사항 현장 점검",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNbFl3U1EyQmY0aldld0tWV2J2WENGVDVKMjd3Y2J3b3J3aGV5ZEkxc0lfZFN3MTdua0MzY0ZEWUJsX2VCSkhWRVZhbTVSVnB0LUNfQ1N0RmRfc05CTEhqTjdlOGE0bWtOdENCMQ?oc=5",
+   "src": "뉴스N제주",
+   "d": "2026-12-23",
+   "outlets": [
+    "제민일보",
+    "뉴스N제주"
+   ],
+   "n": 2,
+   "sec": "정치/행정"
+  },
+  {
+   "t": "[2026 제주관광대상 수상업체 탐방] “제주 머물수록 회복되는 섬”",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YaldhRGVleGF6bFBrQTlDcjN4cDVwd05Gdk1BNHgxaTdxS2pRbFEzbWVNY3BXX3RqZ3E5MG9Qdy12UjNQNDJkQ044RnB2c3M2dDh6R0hDcmh0OWgwbFVTaXgzTGZKZ3VURU1rM9IBcEFVX3lxTE9QVnJVTDl2MGpkQkJ2bjJ0b1djRW1UZ0dXUDBGVElCMzdSa3FYbFhNZ21TeGZFbHNpU2NCbThRM21zWVBwUWUxdFdFUGRoVV83YkM1WFBsMm04SS1Sdlp1d01GN2ZMMWlKLVBGQUw0QjQ?oc=5",
+   "src": "미디어제주",
+   "d": "2026-12-23",
+   "outlets": [
+    "미디어제주",
+    "제민일보"
+   ],
+   "n": 2,
+   "sec": "문화/관광/스포츠"
   },
   {
    "t": "일도초 어린이들, 아나바다 장터 수익금 초록우산에 기부",
@@ -3747,20 +4870,6 @@
    "sec": "교육/청년"
   },
   {
-   "t": "민주당 제주도당도 반발…“공공기관 이전 결과 받아들이기 어려워”",
-   "link": "https://www.newsjeju.net/news/articleView.html?idxno=430247",
-   "src": "뉴스제주",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "뉴스제주"
-   ],
-   "outlets": [
-    "뉴스제주"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
    "t": "조국혁신당 제주도당 “제주 패싱”…공공기관 이전 전면 재검토 촉구",
    "link": "https://www.newsjeju.net/news/articleView.html?idxno=430238",
    "src": "뉴스제주",
@@ -4193,20 +5302,6 @@
    ],
    "n": 1,
    "sec": "교육/청년"
-  },
-  {
-   "t": "[이원후 세상이 보이는 심리상담실 칼럼](25)칭찬 중독",
-   "link": "https://www.newsnjeju.com/news/articleView.html?idxno=307589",
-   "src": "뉴스N제주",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "뉴스N제주"
-   ],
-   "outlets": [
-    "뉴스N제주"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
   },
   {
    "t": "[현장] “취업하고 싶은 사람 모여라”…연말에도 열린 제주 일자리 만남",
@@ -4795,888 +5890,6 @@
    ],
    "n": 1,
    "sec": "사건사고/기타"
-  },
-  {
-   "t": "합성목재 생산·공공조달 경쟁력 확보",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229644",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "AI 풍력발전 유지관리 기술 개발",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229643",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "환경/에너지"
-  },
-  {
-   "t": "팥죽 드세요",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229612",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "방파제 산책",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229610",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "고교 때 농협중앙회 합격, 40년 농협맨으로 ‘승승장구’",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229638",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "\"제주 농작물 피해...보상금 신속하게 지급하겠다”",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229637",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "\"한 해 농사 망쳤다\"...기후재난 피해 현실적 보상 요구",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229636",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "[10대 뉴스] 제2공항 건설 여부 2027년 상반기 결정",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229635",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
-   "t": "제주대학교병원, 뇌혈관 전용 수술센터 개소",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229634",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "교육/청년"
-  },
-  {
-   "t": "제주지방변호사회, 김문영 경감, 임현정 경위, 이한준 경장, 송예희 순경 ‘올해의 우수 경찰관’ 선정",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229631",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "안전/민원행정"
-  },
-  {
-   "t": "백록초등학교 학생들, 희귀질환 투병 친구 돕기 나서",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229628",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "교육/청년"
-  },
-  {
-   "t": "김희찬 서귀포시장, ‘찾아가는 주민과의 대화’ 통해 건의사항 161건 접수",
-   "link": "http://www.jejunews.com/news/articleView.html?idxno=2229627",
-   "src": "제주일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주일보"
-   ],
-   "outlets": [
-    "제주일보"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
-   "t": "부산·전북 “환영”…경남·제주 “수용 못해” 반발",
-   "link": "https://www.sedaily.com/article/20130447?ref=naver",
-   "src": "sedaily.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "sedaily.com"
-   ],
-   "outlets": [
-    "sedaily.com"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "제주·경남 ‘충격’ 충청·경북 ‘대박’… 공기업 이전 놓고 지역 간...",
-   "link": "https://www.seoul.co.kr/news/politics/2026/12/23/20261223500277?wlog_tag3=naver",
-   "src": "seoul.co.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "seoul.co.kr"
-   ],
-   "outlets": [
-    "seoul.co.kr"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "[내일 날씨] 12월 24일 아침 영하 4도…중부 내륙 짙은 안개, 남부·제주...",
-   "link": "https://www.vegannews.co.kr/news/article.html?no=428638",
-   "src": "vegannews.co.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "vegannews.co.kr"
-   ],
-   "outlets": [
-    "vegannews.co.kr"
-   ],
-   "n": 1,
-   "sec": "안전/민원행정"
-  },
-  {
-   "t": "'생방송 투데이' 삼촌 어디가요, 겨울 제주에서 만난 당근 부부",
-   "link": "https://www.joongangenews.com/news/articleView.html?idxno=573231",
-   "src": "joongangenews.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "joongangenews.com"
-   ],
-   "outlets": [
-    "joongangenews.com"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "제주의 문화예술, 무엇을 남기고 어디로 나아갈 것인가",
-   "link": "https://www.samdailbo.com/news/articleView.html?idxno=300316",
-   "src": "samdailbo.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "samdailbo.com"
-   ],
-   "outlets": [
-    "samdailbo.com"
-   ],
-   "n": 1,
-   "sec": "문화/관광/스포츠"
-  },
-  {
-   "t": "제주 이상기후 피해 콩‧메밀 농가 40억원 지원",
-   "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408091",
-   "src": "jejumaeil.net",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "jejumaeil.net"
-   ],
-   "outlets": [
-    "jejumaeil.net"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "경기농협, 제주 우박 피해 농축협에 성금 2000만원 전달",
-   "link": "https://www.nongmin.com/article/20261223500374",
-   "src": "nongmin.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "nongmin.com"
-   ],
-   "outlets": [
-    "nongmin.com"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "전북·대구 \"환영\" 제주 \"참담\"… 공공기관 이전 희비 교차",
-   "link": "https://www.fnnews.com/news/202612231803525898",
-   "src": "fnnews.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "fnnews.com"
-   ],
-   "outlets": [
-    "fnnews.com"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "[독자기고] 혈액 수급 위기, 도민 생명나눔으로 이겨냈다",
-   "link": "https://www.jemin.com/news/articleView.html?idxno=854598",
-   "src": "jemin.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "jemin.com"
-   ],
-   "outlets": [
-    "jemin.com"
-   ],
-   "n": 1,
-   "sec": "복지/사회서비스"
-  },
-  {
-   "t": "부영그룹 창신대, 성산글로벌·세코더그레이드와 산학협력 MOU 체결",
-   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175247",
-   "src": "ttlnews.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "ttlnews.com"
-   ],
-   "outlets": [
-    "ttlnews.com"
-   ],
-   "n": 1,
-   "sec": "교육/청년"
-  },
-  {
-   "t": "'벤투 원픽' 서재민, 전북 현대행 확정…제주·대전 제치고 바이아웃 이...",
-   "link": "https://www.jemin.com/news/articleView.html?idxno=854589",
-   "src": "jemin.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "jemin.com"
-   ],
-   "outlets": [
-    "jemin.com"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "해녀의 삶·문화 경험하게 하니 가능성 '확인'",
-   "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408089",
-   "src": "jejumaeil.net",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "jejumaeil.net"
-   ],
-   "outlets": [
-    "jejumaeil.net"
-   ],
-   "n": 1,
-   "sec": "문화/관광/스포츠"
-  },
-  {
-   "t": "공공기관 유치 '사실상 실패'…제주 정치권 강력 반발",
-   "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408088",
-   "src": "jejumaeil.net",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "jejumaeil.net"
-   ],
-   "outlets": [
-    "jejumaeil.net"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
-   "t": "제주도, 한국마사회 유치 실패…\"국가균형성장 원칙 역행 처사\" 강력 비...",
-   "link": "https://news.tf.co.kr/read/national/2405010.htm",
-   "src": "news.tf.co.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "news.tf.co.kr"
-   ],
-   "outlets": [
-    "news.tf.co.kr"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "제주 기업 AI 이용률 전국 1/3 수준",
-   "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69070?feed=na",
-   "src": "JIBS",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "JIBS"
-   ],
-   "outlets": [
-    "JIBS"
-   ],
-   "n": 1,
-   "sec": "신산업/AX"
-  },
-  {
-   "t": "이전 공공기관 꼴랑 1곳이라니…다시 불거진 '제주 홀대론'",
-   "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408068",
-   "src": "jejumaeil.net",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "jejumaeil.net"
-   ],
-   "outlets": [
-    "jejumaeil.net"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "세종 27개 vs 제주 1개…'나눠먹기 배제' 2차 공공기관 지방이전에 '희비...",
-   "link": "https://www.yna.co.kr/view/AKR20261223141300063?input=1195m",
-   "src": "연합뉴스",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "연합뉴스"
-   ],
-   "outlets": [
-    "연합뉴스"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "\"제주 평대 해안사구, 주민주도 자연공존지역으로\"",
-   "link": "https://www.yna.co.kr/view/AKR20261223149800056?input=1195m",
-   "src": "연합뉴스",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "연합뉴스"
-   ],
-   "outlets": [
-    "연합뉴스"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "21년 만의 공공기관 대이동…한은 반발·제주 불만에 ‘균형성장’ 시험...",
-   "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514217",
-   "src": "ilyo.co.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "ilyo.co.kr"
-   ],
-   "outlets": [
-    "ilyo.co.kr"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "세종엔 27곳, 34곳 원한 제주엔 1곳",
-   "link": "https://www.m-i.kr/news/articleView.html?idxno=2034663",
-   "src": "m-i.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "m-i.kr"
-   ],
-   "outlets": [
-    "m-i.kr"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "제주 세계 섬 축제, 미식의 즐거움이 이웃사랑으로",
-   "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403687",
-   "src": "제주도민일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주도민일보"
-   ],
-   "outlets": [
-    "제주도민일보"
-   ],
-   "n": 1,
-   "sec": "문화/관광/스포츠"
-  },
-  {
-   "t": "공공기관 이전 진통 예고…빠지는 과천·못 받은 제주 반발",
-   "link": "https://www.fnnews.com/news/202612231544066409",
-   "src": "fnnews.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "fnnews.com"
-   ],
-   "outlets": [
-    "fnnews.com"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "간절곶·호미곶·성산일출봉 연말연시 해돋이·해넘이 인파로 올해도 북...",
-   "link": "https://www.gokorea.kr/news/articleView.html?idxno=890289",
-   "src": "gokorea.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "gokorea.kr"
-   ],
-   "outlets": [
-    "gokorea.kr"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "국가균형발전에 제주는 없었다…또다시 '1%의 한계'",
-   "link": "https://www.nocutnews.co.kr/news/6626305?utm_source=naver&utm_medium=article&utm_campaign=20261223162203",
-   "src": "nocutnews.co.kr",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "nocutnews.co.kr"
-   ],
-   "outlets": [
-    "nocutnews.co.kr"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
-   "t": "2차 공공기관 이전 제주 1곳…지역 정당·시민단체도 '부글부글'",
-   "link": "https://www.samdailbo.com/news/articleView.html?idxno=300297",
-   "src": "samdailbo.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "samdailbo.com"
-   ],
-   "outlets": [
-    "samdailbo.com"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "이재명 정부 공공기관 이전, 제주 몫 0.57%… 홀대 넘어 '냉대' 논란 [2차...",
-   "link": "https://www.fnnews.com/news/202612231548257335",
-   "src": "fnnews.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "fnnews.com"
-   ],
-   "outlets": [
-    "fnnews.com"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "제주에서 맛본 세계의 섬… 그날의 한 끼가 665만 원의 나눔으로",
-   "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69059?feed=na",
-   "src": "JIBS",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "JIBS"
-   ],
-   "outlets": [
-    "JIBS"
-   ],
-   "n": 1,
-   "sec": "복지/사회서비스"
-  },
-  {
-   "t": "농산물 직거래 확대·체전 인프라 확충…제주시 올해 우수과제 선정",
-   "link": "https://www.mediajeju.com/news/articleView.html?idxno=368073",
-   "src": "mediajeju.com",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "mediajeju.com"
-   ],
-   "outlets": [
-    "mediajeju.com"
-   ],
-   "n": 1,
-   "sec": "문화/관광/스포츠"
-  },
-  {
-   "t": "[속보] 공공기관 174개 기관 지역이전 확정...제주도는 '단 1개'",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yR0J0b0RjR09ieWo1bHZpVTJOZnZuV3FveFd6eWVzdzM5dkUtUGE2R3IzZlRadDFLY1lkektldnhsT3M4a3NVcjFDUFY2WjdXM1dnT0JQV000UlBsZGhmN0xmZmo5TU1aMlN0Z01DRFpzRTg?oc=5",
-   "src": "헤드라인제주",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "헤드라인제주"
-   ],
-   "outlets": [
-    "헤드라인제주"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "지역균형발전 맞나요?... 174곳 중 제주엔 1곳뿐",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhpbVItNmJkSjFQUDNnRkJ6LWZxM2tZcTQ5eDJQc3dVbGNDNzVXQm1HVlg1dGFuOWlnVnBQMTVfYkJITFdPWEI2RU5raVZrX2ttczlra3JfNWsxNGNiMklPWjNRT0x1X0Y0T1VCUlRKVk5wU1R6bnRKSXd2TjlmRkNnaU5qQQ?oc=5",
-   "src": "조선일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "조선일보"
-   ],
-   "outlets": [
-    "조선일보"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
-   "t": "국민의힘 제주도당 \"제주는 대한민국이 아니냐\"",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QOUFmcUFYcGFOTk5UT3d0U1BxdkViTDlOWXZVUGxZZFNZd0YydGtWTVdqY0NGbERadGFyUDBXTWNxal91U1ZDN3RYQVlNZDQyUEtYZUl4bncza3NmSzRlR2h6TmU0VHNk?oc=5",
-   "src": "한라일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "한라일보"
-   ],
-   "outlets": [
-    "한라일보"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
-   "t": "제주도, 화장품 기업 50곳 브랜드 육성·해외 판로 지원",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrdlp6OEhyUkdBQllTaTdvZFU3Uy1UazVsM3U4bTBYcGZwT1hXZDlBSzRIX2RKZVJHY3FUTE52ODE4NlNPWms1bmZIRVY4R3FPbHczNU9HaWZFZ0NMTjBrb1RBSXJQSGxBNjIwOVVSVng1bEdyTGduT9IBeEFVX3lxTFBrdlp6OEhyUkdBQllTaTdvZFU3Uy1UazVsM3U4bTBYcGZwT1hXZDlBSzRIX2RKZVJHY3FUTE52ODE4NlNPWms1bmZIRVY4R3FPbHczNU9HaWZFZ0NMTjBrb1RBSXJQSGxBNjIwOVVSVng1bEdyTGduTw?oc=5",
-   "src": "뉴시스",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "뉴시스"
-   ],
-   "outlets": [
-    "뉴시스"
-   ],
-   "n": 1,
-   "sec": "창업/경제"
-  },
-  {
-   "t": "공공기관 이전 제주도 초라한 성적표",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhZ3M5QVhWck9HMFRHdlpnazROVEs5TWxGREttOUJOaXhSbzdHcVJicGhyTzI5cDFYelhCOWdTMUFMY0hPcHBMN1F5cmlWamlVRl9TcjZfWDFVYjJmNm45NGpRd25ESmFwd09TSmU5MA?oc=5",
-   "src": "제주도민일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주도민일보"
-   ],
-   "outlets": [
-    "제주도민일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "제주도·의회 “정부 공공기관 지방 이전 계획 불수용”",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jQWhmZ3k2ak9QbGJmQzFnWHdFQS15UU1hRWV3dzZLZ0E1VEpkZHQ1N09rbTlFT0JscHVIc3c5ei12czJDdXV0UENvV3VwZ1dmM2pIcE9pWG1fczZSdWkxazl2LXByS1BjV3h0cdIBcEFVX3lxTE50M2RIbTdiTFBZV05pV1FzZnQ4VXdabjhsZVFRMUJfNUZFbTJzRGZYQ2c1QzlMRUpxMUlSajR0MkVHUlR5Q3NHakxCMGxhS2pBanhFVS13V1Z1aWpxLTMxY0Zqd1lLTl9SWTB5NjdCdEo?oc=5",
-   "src": "삼다일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "삼다일보"
-   ],
-   "outlets": [
-    "삼다일보"
-   ],
-   "n": 1,
-   "sec": "정치/행정"
-  },
-  {
-   "t": "제주도청 로비, 사회연대경제 제품 구매 열기 ‘후끈’",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xdUpMY2FjRVF6bVltT0ZlOTdsWUhteUttZzFXSVhYTlNQVHd2TGM4S2FlRnVkdXZrZjAzLXRFdG84YWV5LTM0Sm8xR2RLWk8tMnRyMmtKcHlMcEQ4WmJDa09vN1Jyb0FxVFQzY1JB?oc=5",
-   "src": "제주투데이",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주투데이"
-   ],
-   "outlets": [
-    "제주투데이"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "제주창조경제혁신센터, \"제주를 AX 거점으로 키우자\"…산학연 'AI 원팀' 기업과 뛴다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WS09SbUF3elRwME1FUXdoNlhpYVZOYzkya3ZHS24zUGJLMFkwVV9uWERoSVVmZm1QeTIxeWE0MllDNF9DRkxKSXZSVURsVl9yTlFxd2xoOXZqdw?oc=5",
-   "src": "한국경제",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "한국경제"
-   ],
-   "outlets": [
-    "한국경제"
-   ],
-   "n": 1,
-   "sec": "신산업/AX"
-  },
-  {
-   "t": "[특별기고] 피지컬AI, 제주는 '작은 현장'에서 시작하자",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wd3lXUHluTHRESFlSZHp2QmhjYzZraUt3LTdGUk1mcElxWU5LMUlqc1pzQnRVamZvNXBmU3FFel8yUVlDZnJaVENTdXZjeFVLaVViMTFWMXU3QUY3a3pxTENNbEk0aUU?oc=5",
-   "src": "제민일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제민일보"
-   ],
-   "outlets": [
-    "제민일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "[제주] 인공지능(AI)이 서류를 살피면, 행정은 사람을 본다",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oY29jM0xTY3Mza3BZY2Jna3Q2X0tTeVdTempNenpzbWxwYmtIaE5COVhWa0pyd0xCUFBPVVBEeEdYUFBwZF95Z2xJdFYzMDRaeUlNT09zQ2NIUl9ZSFZyODF4Nmg3YnBFVGs2Y0hPSGtXdw?oc=5",
-   "src": "월간친환경",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "월간친환경"
-   ],
-   "outlets": [
-    "월간친환경"
-   ],
-   "n": 1,
-   "sec": "신산업/AX"
-  },
-  {
-   "t": "[10대 뉴스]AI·스마트기기 부정행위 논란…제주 시험장도 비상",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZmFncTRUbFNGMzVHV00zQ3phckFnUi13Mi1rVmp0NDB5YVpuRGUwNHV2RjdyU212cVF5WERqTnJjZktEZ1cybVdTeTZ0RVlMdERUckxrZjU1STlZOU56R1VkUlR3dFU?oc=5",
-   "src": "제민일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제민일보"
-   ],
-   "outlets": [
-    "제민일보"
-   ],
-   "n": 1,
-   "sec": "신산업/AX"
-  },
-  {
-   "t": "제주 발달장애인긴급돌봄센터, 보건복지부장관상 수상",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52d3dMMXhhRUVESVU2bXdpeHo5MXl4aFFiZEVLNURtNm9JZWE3dE1qVTZKTk5tQm5tcVIybDlCVGNZajVlSWQ3WXJhZk1pTEJ6bWJtWUtkSGlVMzZSa0ltLTNvWkVOTGdJ?oc=5",
-   "src": "DWBNEWS",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "DWBNEWS"
-   ],
-   "outlets": [
-    "DWBNEWS"
-   ],
-   "n": 1,
-   "sec": "복지/사회서비스"
-  },
-  {
-   "t": "2027년 제주가치돌봄 제공기관 설명회 개최",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YbHRZT0RTdWd1SUdzZm9JamkyMlAwMjJub1lXZDMxQVIyelJTRjVmUDVlbndPZzZiMjNUOFhTWVYwbTZWRU1QT2xLR2lDVEVYdnNuM0daVVY5b1Y0Sl9HMmRJRkg4aF9DbjVCM0ln?oc=5",
-   "src": "지금제주",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "지금제주"
-   ],
-   "outlets": [
-    "지금제주"
-   ],
-   "n": 1,
-   "sec": "복지/사회서비스"
-  },
-  {
-   "t": "제주특별자치도청소년상담복지센터 2026년 청소년상담복지 사업 보고대회 개최",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxN1NjUURFME55bkZXdVcwbEdFX3NIb2Z3MUhOQk81R2gtZVRDT29LdkUyX3BHUHZEamdzU3JWN1hhWlJ1MFFWUFFzVmpCMS01ZWlRTzByd2dqejB4QkZiTUxVMFkwZzdWTnNGZzN3?oc=5",
-   "src": "지금제주",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "지금제주"
-   ],
-   "outlets": [
-    "지금제주"
-   ],
-   "n": 1,
-   "sec": "교육/청년"
-  },
-  {
-   "t": "감귤 떨어지고 월동무 상처…제주 서귀포 3개 읍·면 특별재난지역 선포",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51TjM2MTFkb3BMTnowSTFySmxjZlk0Ry05RGg2WmdvX3didHlWdHluaWNKN3pKTDhSbGRnOFJSRjZSVWE3enRZNU1KN29jVlNuSnlNQTZQTDU?oc=5",
-   "src": "포커스타임즈",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "포커스타임즈"
-   ],
-   "outlets": [
-    "포커스타임즈"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "졸업해도 제주에 남는 청년농 만든다, 농업 AX 인재 양성 협약",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JREFpekVqdUJrd0JaSWxJX3dmSXZicGdUaEdiUHZObHJGV3VkZVZlbUJsQnJZOUJLY05zVTJRTTkxOVBlRl9weTFSTElXTGwzZXVjMHVvbE1pNFF6Y3JIeDRxd1RqOERNUGRLc0JlQzhOSWQ4c0FB0gF0QVVfeXFMTkVfTV80RTNMbnhyeG8wUWZpbWhhdmhobVU0bThpa1E2aGw0ZGliSTJEejBnUmhSajZMYnBZQzlCYzctT2tsZzNlUXRDYnB1N3VnSVU0RUdjaUtYSDdjUXNJUGpRMU1LWFZaelA4eGNIVXFxWEI?oc=5",
-   "src": "OhmyNews",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "OhmyNews"
-   ],
-   "outlets": [
-    "OhmyNews"
-   ],
-   "n": 1,
-   "sec": "교육/청년"
-  },
-  {
-   "t": "제주농협·제주감귤연합회, 동짓날 서울 봉은사서 노지감귤 판촉행사 실시",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KM1drVW8tTmQ3SERTazlIc2JMcm4yYTlobWhJVEtRSzZEcXRuZml3ZmZRWjVHMFFrRFFaQVkzZS1jU0VpY3ZEVzZGdDNIZnpldG1ZVXRoanJzc2VDb2E3S1NiS3JYU1MtS0EzS1dn?oc=5",
-   "src": "지금제주",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "지금제주"
-   ],
-   "outlets": [
-    "지금제주"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "전국 농민들의 따뜻한 나눔, 길안면 산불피해 주민에게 제주 감귤 전달",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jM3liN2NHSHJac05SVkdqTFNWcmloMGZURUxzbE4yV3JvYVFYSGwwWXJ5cWxfUjRQb2p1Zko3NldMdlJOU3hHX3dxRFNpYnZDZ3ZkdTNISGU2eU1oRnU2RVlaSQ?oc=5",
-   "src": "안동뉴스",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "안동뉴스"
-   ],
-   "outlets": [
-    "안동뉴스"
-   ],
-   "n": 1,
-   "sec": "1차산업"
-  },
-  {
-   "t": "제주, 분산에너지 특화지역 4곳 모두 지정…이웃 간 전력 거래 길 열렸다",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVbnZNcGN2LXoybEdHTEYtRS1aRHVJdDcwTUtqbE1hNEpPdEVhQTdBRGl5VkpVVjZoOF9fcXltQUdDaGVGMzF6Mjkzbi1TQjlSUnE4WHR0MjV5UFJEZ3VkY2lzclJaQ2dqNkNz?oc=5",
-   "src": "BBS불교방송",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "BBS불교방송"
-   ],
-   "outlets": [
-    "BBS불교방송"
-   ],
-   "n": 1,
-   "sec": "환경/에너지"
-  },
-  {
-   "t": "제주 분산에너지 특화지역 4개 모델 추가 지정…남는 태양광 전기 주민 소득으로",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mcDBZZ2hYRUUwTm5VMHFqaS1fVmN6clFkcHhOVWxOak5fWXY3QkxRWElXRXZkR1hhVlVtb1V0M3RzMDB0Tlp2TzZGaHZibzVERWpKZjNnYm00d2JCSXJDTWlEVXUyRWlpQ3lZ0gFuQVVfeXFMTzJSSVp0SXdFZVNPWlRjSXRjZEg2NW9Wd2ctbU9qNVdnYmM3OWRLZmdNNlpjM2RERTlFamRXVWdaeVVLbmRnWVdLbHdUcUlENVR2Tnh3aGdjSU5qcjdna0lSVzYxd1ZrUHprNXpPU0E?oc=5",
-   "src": "제주뉴스",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주뉴스"
-   ],
-   "outlets": [
-    "제주뉴스"
-   ],
-   "n": 1,
-   "sec": "환경/에너지"
-  },
-  {
-   "t": "제주가 만든 전기 제주가 쓴다",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91b2wxa1BKdndzblBibXNmRXppZnFyLTItVVNCcVpvdUg1WTAxMXVOZThwZVRjTkdwdlRlT1NxSS05VzdKOW5NemlKR0s1cXRNaDUtRjNoSm5qOXJOS0tGMXo5NEZyRDA?oc=5",
-   "src": "제민일보",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제민일보"
-   ],
-   "outlets": [
-    "제민일보"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "\"나무 관찰하고 오름 탐방\" 겨울철 제주 만나는 생태 프로그램",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82bDRpZmtSU095R05abUt0SE4zYnZYLWFVS2s1UU5XMDN3Ymh1V04ySHZmMC1tVURSMzNEWnd1VElQQjR5UDllR3FKN3lSNk1WaDdmeDk2enpYSloyUUZUcnJ6YjQzSzJwYXhJQUdR?oc=5",
-   "src": "제주투데이",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "제주투데이"
-   ],
-   "outlets": [
-    "제주투데이"
-   ],
-   "n": 1,
-   "sec": "사건사고/기타"
-  },
-  {
-   "t": "제주 주말까지 해상 기상악화…해경 \"사고 주의\"",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81RE9QUi1YNzNqSnpYalVlMDJzdWhSMU9WSzRIUXVJa2NLSnVkVjRGRDB6VUd5TlVHaWJGcllxRHh6SnFMdzJzRGdTd1J4Y2FTTGM3RFZKY2ZrdkVNcU5JV1lGVkdweEdvM1pkUC1kMHJ6MTdYR2VTM9IBeEFVX3lxTE81RE9QUi1YNzNqSnpYalVlMDJzdWhSMU9WSzRIUXVJa2NLSnVkVjRGRDB6VUd5TlVHaWJGcllxRHh6SnFMdzJzRGdTd1J4Y2FTTGM3RFZKY2ZrdkVNcU5JV1lGVkdweEdvM1pkUC1kMHJ6MTdYR2VTMw?oc=5",
-   "src": "뉴시스",
-   "d": "2026-12-23",
-   "outlets_prev": [
-    "뉴시스"
-   ],
-   "outlets": [
-    "뉴시스"
-   ],
-   "n": 1,
-   "sec": "안전/민원행정"
   }
  ]
 }
